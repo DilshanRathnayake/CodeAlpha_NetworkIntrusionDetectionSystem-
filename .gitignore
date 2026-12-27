@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Suricata & runtime logs
+*.log
+*.json
+*.pcap
+fast.log
+eve.json
+stats.log
+suricata.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+*~
